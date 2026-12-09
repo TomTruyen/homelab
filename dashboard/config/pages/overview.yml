@@ -18,6 +18,8 @@
               links:
                 - title: GitHub
                   url: https://github.com/TomTruyen?tab=repositories
+                - title: GitHub TTDigital-Dev
+                  url: https://github.com/orgs/TTDigital-dev/repositories
                 - title: Hetzner Cloud
                   url: https://console.hetzner.com
                 - title: Namecheap
@@ -37,9 +39,10 @@
           show-source-icon: true
           token: ${GITHUB_TOKEN}
           repositories:
-            - TomTruyen/fynix
-            - TomTruyen/soteria-authenticator
-            - TomTruyen/get-reminded
+            - TTDigital-dev/fynix
+            - TTDigital-dev/focus
+            - TTDigital-dev/folio
+            - TTDigital-dev/advocaat-truyen
 
         - type: rss
           title: Proton Blog
@@ -64,6 +67,31 @@
               shortcut: "!gh"
               url: "https://github.com/search?q={QUERY}&type=repositories"
 
+        # Organisation Repositories
+        - type: group
+          define: &shared-properties
+            type: repository
+            token: ${GITHUB_ORG_TOKEN}
+            pull-requests-limit: 3
+            issues-limit: -1
+            commit-limit: -1
+          widgets:
+            - title: Fynix
+              repository: TTDigital-dev/fynix
+              <<: *shared-properties
+          
+            - title: Folio
+              repository: TTDigital-dev/folio
+              <<: *shared-properties
+
+            - title: Focus
+              repository: TTDigital-dev/focus
+              <<: *shared-properties
+              
+            - title: Advocaat Truyen
+              repository: TTDigital-dev/advocaat-truyen
+              <<: *shared-properties
+
         # Personal Repositories
         - type: group
           define: &shared-properties
@@ -73,24 +101,12 @@
             issues-limit: -1
             commit-limit: -1
           widgets:
-            - title: Fynix
-              repository: TomTruyen/fynix
-              <<: *shared-properties
-
             - title: Soteria
               repository: TomTruyen/soteria-authenticator
               <<: *shared-properties
 
             - title: Portfolio
               repository: TomTruyen/tomtruyen-dev-portfolio
-              <<: *shared-properties
-
-            - title: Blog
-              repository: TomTruyen/obsidian-blog-site
-              <<: *shared-properties
-
-            - title: Mailsift
-              repository: TomTruyen/mailsift
               <<: *shared-properties
 
             - title: VPS-Deploy
@@ -103,27 +119,6 @@
 
             - title: Nexus
               repository: TomTruyen/nexus-asset-management
-              <<: *shared-properties
-
-            - title: HouseCalc
-              repository: TomTruyen/house-price-calculator
-              <<: *shared-properties
-
-        # Organisation Repositories
-        - type: group
-          define: &shared-properties
-            type: repository
-            token: ${GITHUB_ORG_TOKEN}
-            pull-requests-limit: 3
-            issues-limit: -1
-            commit-limit: -1
-          widgets:
-            - title: TT Digital Template
-              repository: TTDigital-dev/tt-digital-template
-              <<: *shared-properties
-
-            - title: ThijsWoodworking
-              repository: TTDigital-dev/thijswoodworking
               <<: *shared-properties
 
         - type: group
