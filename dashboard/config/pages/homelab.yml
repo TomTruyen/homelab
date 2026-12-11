@@ -29,7 +29,7 @@
           title: Homelab Services
           sites:
             - title: Home Assistant
-              url: http://homeassistant:80/
+              url: https://ha.tomtruyen.dev
               icon: si:homeassistant
             - title: Pi-Hole
               url: http://192.168.0.150:8081/admin
