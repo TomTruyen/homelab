@@ -37,7 +37,7 @@
 
         - type: releases
           show-source-icon: true
-          token: ${GITHUB_TOKEN}
+          token: ${GITHUB_ORG_TOKEN}
           repositories:
             - TTDigital-dev/fynix
             - TTDigital-dev/focus
