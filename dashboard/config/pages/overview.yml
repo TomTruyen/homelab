@@ -10,8 +10,8 @@
                   url: https://account.proton.me/apps
                 - title: Obsidian
                   url: obsidian://open?vault=vault
-                - title: Notion
-                  url: https://www.notion.so
+                - title: Folio
+                  url: https://notes.tomtruyen.dev
                 - title: ChatGPT
                   url: https://chat.openai.com/
             - title: Development
